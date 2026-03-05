@@ -1,0 +1,5 @@
+Util\JpaUtil.class
+itson\superheroesjpa\SuperHeroesJPA.class
+entity\IdentidadSecreta.class
+entity\SuperHeroe.class
+entity\Universo.class
